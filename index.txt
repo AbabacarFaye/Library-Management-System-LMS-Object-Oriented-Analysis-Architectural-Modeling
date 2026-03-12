@@ -1,0 +1,45 @@
+        +-------------+
+        |   Book      |
+        +-------------+
+        | id          |
+        | title       |
+        | author      |
+        | status      |
+        +-------------+
+        | borrow()    |
+        | returnBook()|
+        +-------------+
+
+             |
+             |
+             v
+
+      +---------------+
+      | BorrowTransaction |
+      +---------------+
+      | transactionId |
+      | borrowDate    |
+      | returnDate    |
+      +---------------+
+
+        ^          ^
+        |          |
+
++--------------+   +-------------+
+|   Member     |   |  Librarian  |
++--------------+   +-------------+
+| memberId     |   | librarianId |
+| name         |   | name        |
++--------------+   +-------------+
+
+         ^
+         |
+         v
+
+   +----------------+
+   | LibrarySystem  |
+   +----------------+
+   | books          |
+   | members        |
+   | transactions   |
+   +----------------+
